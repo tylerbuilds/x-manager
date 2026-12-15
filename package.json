@@ -70,6 +70,9 @@
     "react-use": {
       "js-cookie": "^3.0.7"
     },
-    "uuid": "^11.1.1"
+    "uuid": "^11.1.1",
+    "flat-cache": "4.0.1",
+    "minimatch@9": "11.0.13",
+    "esbuild": "0.28.2"
   }
 }
